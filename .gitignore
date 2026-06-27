@@ -1,0 +1,7 @@
+retail_analytics.duckdb
+logs/
+target/
+.env
+__pycache__/
+*.pyc
+.DS_Store
